@@ -30,4 +30,4 @@ Python 3 (standard library only): variables, functions, dictionaries, lists, `if
 ![Screenshot](screenshots/output.png)
 
 ## Repository
-https://github.com/YOUR_USERNAME/Simple-Python-Chatbot
+https://github.com/Yukta188/Chatbot
